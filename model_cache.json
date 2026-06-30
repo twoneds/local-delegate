@@ -1,0 +1,18 @@
+{
+  "models": [
+    "qwen3.6-27b-mtplx-optimized-speed",
+    "qwen3.5-35b-a3b",
+    "qwen3.5-27b-claude-4.6-opus-distilled-mlx",
+    "qwen3.5-9b-optiq",
+    "qwen3.5-9b",
+    "qwen3.5-0.8b-optiq",
+    "google/gemma-4-e4b",
+    "google/gemma-4-e2b",
+    "qwen/qwen3-coder-next",
+    "meta-llama-3.1-8b-instruct",
+    "qwen/qwen3-30b-a3b-2507",
+    "qwen/qwen3-4b-thinking-2507",
+    "qwen/qwen3-4b-2507"
+  ],
+  "updated": 1782775806.769622
+}
